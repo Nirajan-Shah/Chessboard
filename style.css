@@ -1,0 +1,45 @@
+body{
+    background-color: blue;
+    color: white;
+}
+
+.chessboard{
+    /* height: 400px; */
+    /* width: 400px; */
+    margin: auto;
+}
+
+.white{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    /* padding-top: 0px; */
+}
+.black{
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    color: white;
+}
+.black-white{
+    display: flex;
+}
+
+.queen{
+    font-size: 50px; 
+    color: red;
+    
+
+}
+
+p{
+    color: black;
+    font-size: 40px; /*It was just a matter of size.*/
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
